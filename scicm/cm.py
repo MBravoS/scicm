@@ -44,11 +44,8 @@ for _cmap in _cmaps:
 
 
 # Registering the maps with matplotlib
-if _mpl_ver >= 35:
-    for _cmap in _cmap_dict:
-        _cm.register(_cmap_dict[_cmap])
-else:
-    for _cmap in _cmap_dict:
-        _cm.register_cmap(f'scicm.{_cmap}', _cmap_dict[_cmap])
+for _cmap in _cmap_dict:
+	_cm.register(_cmap_dict[_cmap])
+
 
 locals().update(_cmap_dict)
