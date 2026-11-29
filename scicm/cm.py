@@ -3,20 +3,13 @@ maps and their corresponding reverse order maps, and registers them with matplot
 
 
 from os import path as _path, sep as _sep
-import pkg_resources as _pkg_resources
 from glob import glob as _glob
 from numpy import loadtxt as _loadtxt
 from matplotlib.colors import LinearSegmentedColormap as _LSC
 
 
 # Check for matplotlib version
-_mpl_ver = _pkg_resources.get_distribution('matplotlib').version
-_mpl_ver = [int(s) for s in _mpl_ver.split('.')]
-_mpl_ver = _mpl_ver[0]*10+_mpl_ver[1]
-if _mpl_ver >= 35:
-    from matplotlib import colormaps as _cm
-else:
-    from matplotlib import cm as _cm
+from matplotlib import colormaps as _cm
 
 
 # Grab the path to the colour map data

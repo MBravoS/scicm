@@ -1,3 +1,7 @@
+1.0.7 (28/11/2026):
+-Removed unused handling of colour map in matplotlib versions <3.5.
+-Removed dependency on setuptools used only for handling of matplotlib versions <3.5.
+
 1.0.6 (04/07/2024):
 -Improved checks and error messages for functions in scicm.tools.
 -Improved the documentation for scicm.tools in the source code.
