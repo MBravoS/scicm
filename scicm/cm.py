@@ -45,7 +45,7 @@ for _cmap in _cmaps:
 
 # Registering the maps with matplotlib
 for _cmap in _cmap_dict:
-	_cm.register(_cmap_dict[_cmap])
+    _cm.register(_cmap_dict[_cmap])
 
 
 locals().update(_cmap_dict)
